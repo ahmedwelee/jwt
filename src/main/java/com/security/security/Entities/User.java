@@ -29,6 +29,8 @@ public class User implements UserDetails {
     private String password;
     @Enumerated(EnumType.STRING)
     private Role role;
+    private boolean mfaEnabled;
+    private String secret;
 
     @Override
     public Collection<? extends GrantedAuthority> getAuthorities() {
